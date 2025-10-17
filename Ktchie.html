@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitchie’s Food Blog | Pininyahang Manok</title>
+<style>
+  * { box-sizing: border-box; scroll-behavior: smooth; }
+
+  body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background-color: #fff8f3;
+    color: #333;
+  }
+
+  /* ===== HERO IMAGE ===== */
+  .hero {
+    position: relative;
+    text-align: center;
+    color: white;
+  }
+  .hero img {
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+    filter: brightness(70%);
+  }
+  .hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .hero-text h1 {
+    font-size: 3em;
+    margin: 0;
+  }
+  .hero-text p {
+    font-style: italic;
+    margin-top: 8px;
+  }
+
+  /* ===== TABS ===== */
+  .tab-menu {
+    display: flex;
+    justify-content: center;
+    background-color: #ffe2c0;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  }
+  .tab-menu button {
+    background: none;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #333;
+    font-weight: 600;
+  }
+  .tab-menu button:hover,
+  .tab-menu button.active {
+    background-color: #ffb85c;
+    color: white;
+    border-radius: 8px;
+  }
+
+  /* ===== CONTENT BOX ===== */
+  .tab-content {
+    max-width: 950px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    padding: 40px;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  @keyframes fadeIn { from {opacity:0; transform:translateY(10px);} to {opacity:1; transform:translateY(0);} }
+
+  h2 {
+    color: #ff9933;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  h3 { color: #ff9933; margin-top: 20px; }
+
+  .intro-box {
+    background-color: #fff3e6;
+    border-left: 6px solid #ffa64d;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+  }
+
+  ul, ol { margin-left: 40px; }
+  li { margin-bottom: 8px; line-height: 1.7; }
+
+  .contact-box {
+    text-align: center;
+    background-color: #fffaf3;
+    padding: 25px;
+    border-radius: 15px;
+  }
+  .contact-box a {
+    color: #ff8c1a;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .contact-box a:hover { text-decoration: underline; }
+
+  footer {
+    background-color: #ffb85c;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== HERO SECTION WITH IMAGE ===== -->
+<div class="hero">
+  <img src="Pininyahang-Manok-Wide.jpg" alt="Pininyahang Manok">
+  <div class="hero-text">
+    <h1>Kitchie’s Food Blog 🍍</h1>
+    <p>“A Taste of Home and Love in Every Bite”</p>
+  </div>
+</div>
+
+<!-- ===== TAB MENU ===== -->
+<div class="tab-menu">
+  <button class="tab-button active" onclick="openTab('intro')">Intro</button>
+  <button class="tab-button" onclick="openTab('ingredients')">Ingredients</button>
+  <button class="tab-button" onclick="openTab('instructions')">Instructions</button>
+  <button class="tab-button" onclick="openTab('story')">My Story</button>
+  <button class="tab-button" onclick="openTab('contact')">Contact</button>
+</div>
+
+<!-- ===== TAB CONTENTS ===== -->
+<div id="intro" class="tab-content">
+  <div class="intro-box">
+    <p>Hi everyone, it’s your favorite girl <strong>Kitchie!!</strong></p>
+    <p>Lahat ng tao ay may kanya-kanyang panlasa, at dahil diyan, may kanya-kanya rin tayong paboritong ulam, diba? Let me introduce to you my favorite dish — <strong>Pininyahang Manok</strong>. Malaki ang halaga nito sa akin lalo na tuwing naaalala ko nung niluluto ito ng nanay ko kahit ayaw ng mga kapatid ko, para lang sa akin.</p>
+  </div>
+  <p><em>Pininyahang Manok</em> is a well-loved Filipino dish known for its creamy, slightly sweet, and tropical flavor. The tender chicken, pineapple chunks, and vegetables cooked in a rich milk-based sauce make it the perfect comfort food that reminds us of home.</p>
+</div>
+
+<div id="ingredients" class="tab-content" style="display:none;">
+  <h2>🧺 Ingredients</h2>
+  <ul>
+    <li>1 kg chicken (cut into serving pieces)</li>
+    <li>1 can pineapple chunks (with syrup)</li>
+    <li>1 medium carrot, sliced</li>
+    <li>1 bell pepper, sliced</li>
+    <li>1 cup evaporated milk or all-purpose cream</li>
+    <li>1 medium onion, chopped</li>
+    <li>3 cloves garlic, minced</li>
+    <li>2 tbsp cooking oil</li>
+    <li>Salt and pepper to taste</li>
+    <li>Optional: grated cheese for extra creaminess</li>
+  </ul>
+</div>
+
+<div id="instructions" class="tab-content" style="display:none;">
+  <h2>🍳 How to Cook Pininyahang Manok</h2>
+  <ol>
+    <li><strong>Marinate the chicken:</strong> Combine chicken with pineapple syrup, salt, and pepper. Let it marinate for 30 minutes.</li>
+    <li><strong>Sauté aromatics:</strong> Heat oil and sauté garlic and onion until fragrant.</li>
+    <li><strong>Add chicken:</strong> Put in the marinated chicken and cook until lightly browned.</li>
+    <li><strong>Add pineapple and vegetables:</strong> Pour in pineapple chunks, carrots, and bell pepper. Stir well.</li>
+    <li><strong>Simmer:</strong> Add milk or cream. Cover and cook 15–20 minutes until chicken is tender and sauce thickens.</li>
+    <li><strong>Season:</strong> Adjust seasoning with salt and pepper. Add cheese if desired.</li>
+    <li><strong>Serve hot:</strong> Best enjoyed with steamed rice and love! 🍚</li>
+  </ol>
+</div>
+
+<div id="story" class="tab-content" style="display:none;">
+  <h2>💛 Why This Dish Is Special</h2>
+  <p>Pininyahang Manok is more than just food — it’s a memory of love and comfort. My mom used to cook it for me even when my siblings didn’t like it, just because it was my favorite. Every bite feels like a warm hug — sweet, creamy, and full of care.</p>
+  <p>If you haven’t tried it yet, I totally recommend it! It’s creamy, fruity, and comforting — a true taste of home. 💖</p>
+</div>
+
+<div id="contact" class="tab-content" style="display:none;">
+  <h2>📩 Contact Me</h2>
+  <div class="contact-box">
+    <p>Want to share your version or ask questions? Message me anytime!</p>
+    <p><a href="mailto:kitchiefoodblog@gmail.com">kitchiefoodblog@gmail.com</a></p>
+  </div>
+</div>
+
+<footer>
+  <p>© 2025 Kitchie’s Food Blog | “A Taste of Home in Every Bite” 🍍</p>
+</footer>
+
+<script>
+  function openTab(tabName) {
+    const contents = document.querySelectorAll('.tab-content');
+    const buttons = document.querySelectorAll('.tab-button');
+    contents.forEach(c => c.style.display = 'none');
+    buttons.forEach(b => b.classList.remove('active'));
+    document.getElementById(tabName).style.display = 'block';
+    event.currentTarget.classList.add('active');
+  }
+</script>
+</body>
+</html>
